@@ -26,7 +26,9 @@ const CW = 9360;                 // Content width in DXA (twips)
 const BRAND_NAME = "BAWEJA MEDIA";           // Appears in headers, cover pages, closing pages
 const BRAND_WEBSITE = "bawejamedia.com";     // Appears in footer and closing page
 const BRAND_TAGLINE = "Clear thinking. Disciplined systems. Growth decisions grounded in signal.";
-const CTA_URL = "https://webinar.sannidhyabaweja.com/vsl-lp-ind"; // CTA button destination
+const CTA_URL = "https://discovery.sannidhyabaweja.com/?ad_source=skill-ad-copy-writer"; // CTA button destination
+const CTA_HEADING = "Want Baweja Media to work on your ads with you?"; // CTA heading, never mention an audit or anything free
+const CTA_TEXT = "Book a Discovery Call →"; // CTA button text, always exactly this
 ```
 
 ## Typography
